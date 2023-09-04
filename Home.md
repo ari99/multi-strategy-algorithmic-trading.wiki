@@ -1,12 +1,12 @@
 This project contains algorithms for trading on QuantConnect.
-Features include:
+## Features include:
 ###  A framework to run a multi-strategy algorithm on QuantConnect :
 https://github.com/ari99/multi-strategy-algorithmic-trading/blob/main/frameworkAlgo/myFramework.py
-The custom framework allows for improved tagging, more statistics, and the combined usage of multiple strategies. 
+The custom framework allows for improved order tagging, more statistics, and the combined usage of multiple strategies. 
 
 ### QuantConnect Algo-Framework Algorithm:
 
-This is the default Algo-Framework.
+Algorithms using the default Algo-Framework.
 
 https://github.com/ari99/multi-strategy-algorithmic-trading/blob/main/frameworkAlgo/genericFrameworkAlgo.py
 
@@ -16,7 +16,7 @@ Reference: https://www.quantconnect.com/docs/v2/writing-algorithms/algorithm-fra
 
 https://github.com/ari99/multi-strategy-algorithmic-trading/blob/main/crossoverAlgo/crossoverAlgo.py
 
-### Using manually traded history to run a backtest.
+### Use manually traded history to run a backtest.
 
 https://github.com/ari99/multi-strategy-algorithmic-trading/tree/main/simpleHistory
  
