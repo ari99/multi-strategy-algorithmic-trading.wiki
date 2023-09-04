@@ -20,6 +20,8 @@ https://github.com/ari99/multi-strategy-algorithmic-trading/blob/main/crossoverA
 
 ### Use manually traded brokerage history to run a backtest
 
+You can run a backtest using your trading history to see backtest statistics that your brokerage doesn't provide.
+
 https://github.com/ari99/multi-strategy-algorithmic-trading/tree/main/simpleHistory
  
 You can them compare your manually traded history with algorithmically traded history using the visualization tool project: 
