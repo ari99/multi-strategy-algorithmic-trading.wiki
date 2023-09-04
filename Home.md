@@ -1,7 +1,9 @@
 This project contains algorithms for trading on QuantConnect.
 ## Features include:
 ###  A framework to run a multi-strategy algorithm on QuantConnect :
+
 https://github.com/ari99/multi-strategy-algorithmic-trading/blob/main/frameworkAlgo/myFramework.py
+
 The custom framework allows for improved order tagging, more statistics, and the combined usage of multiple strategies. 
 
 ### QuantConnect Algo-Framework Algorithm:
